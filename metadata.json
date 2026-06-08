@@ -1,0 +1,6 @@
+{
+  "name": "Meditation Timer",
+  "description": "A minimalist,meditation timer featuring a multi-step routine builder, accurate time tracking, ambient pulsing animations, and Web Audio synthesized chimes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
